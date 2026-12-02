@@ -1,0 +1,13 @@
+numpy
+pandas
+pyarrow
+torch
+rasterio
+pyproj
+xgboost
+scikit-learn
+matplotlib
+requests
+earthengine-api
+nbformat
+pytest
